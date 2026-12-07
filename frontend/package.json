@@ -66,10 +66,10 @@
     "@feature-sliced/steiger-plugin": "^0.8.0",
     "@inlang/paraglide-js": "^3.0.0",
     "@rolldown/plugin-babel": "^0.3.0",
-    "@storybook/addon-a11y": "10.6.8",
-    "@storybook/react-vite": "10.6.8",
+    "@storybook/addon-a11y": "10.6.9",
+    "@storybook/react-vite": "10.6.9",
     "@tanstack/router-cli": "^1.167.38",
-    "@types/bun": "1.4.4",
+    "@types/bun": "1.4.5",
     "@types/node": "^26.0.0",
     "@types/pg": "^8.23.1",
     "@types/react": "^19.3.0",
@@ -79,20 +79,20 @@
     "concurrently": "^10.0.5",
     "drizzle-kit": "^0.31.10",
     "lefthook": "^2.1.14",
-    "oxfmt": "^0.79.0",
+    "oxfmt": "^0.80.0",
     "oxlint": "^1.83.0",
-    "oxlint-tsgolint": "7.0.2007",
+    "oxlint-tsgolint": "7.0.2009",
     "shadcn": "^4.21.0",
     "steiger": "^0.10.0",
-    "storybook": "10.6.8",
+    "storybook": "10.6.9",
     "typescript": "7.0.2",
     "ultracite": "8.3.1",
     "vite": "^8.3.0"
   },
   "engines": {
-    "bun": "1.4.4"
+    "bun": "1.4.5"
   },
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.4.5",
   "patchedDependencies": {
     "h3@2.0.1-rc.20": "patches/h3@2.0.1-rc.20.patch"
   }
